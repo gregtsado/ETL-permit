@@ -1,0 +1,39 @@
+
+version: 2
+
+models:
+  - name: init_permit
+    description: >
+      Initial cleaning of permit records loaded from
+      Snowflake landing table.
+
+    columns:
+      - name: NATIONALITY
+        data_tests:
+          - not_null
+
+      - name: YEAR
+        data_tests:
+          - not_null
+
+  - name: stg_permit_nationality
+    description: >
+      Cleaned permit statistics by nationality and year,
+      excluding invalid records and summary rows.
+
+    columns:
+      - name: NATIONALITY
+        data_tests:
+          - not_null
+
+      - name: YEAR
+        data_tests:
+          - not_null
+
+      - name: ACCEPT
+        data_tests:
+          - not_null
+
+      - name: REFUSED
+        data_tests:
+          - not_null
