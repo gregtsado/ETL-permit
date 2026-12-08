@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: permit
+    database: PERMIT_DS
+    schema: PERMIT
+
+    tables:
+      - name: PERMIT_SECTOR_LANDING
+        identifier: PERMIT_SECTOR_LANDING
+        description: landing table loaded by AWS Glue

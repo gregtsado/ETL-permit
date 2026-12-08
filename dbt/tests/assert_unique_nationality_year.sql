@@ -1,0 +1,7 @@
+SELECT
+    NATIONALITY,
+    YEAR,
+    COUNT(*) AS DUPLICATE_COUNT
+FROM {{ ref('stg_permit_nationality') }}
+GROUP BY NATIONALITY, YEAR
+HAVING COUNT(*) > 1

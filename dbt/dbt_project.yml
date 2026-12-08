@@ -1,0 +1,17 @@
+
+name: permit_dbt
+version: '1.0.0'
+config-version: 2
+
+profile: permit_dbt
+
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+
+models:
+  permit_dbt:
+    staging:
+      +materialized: view
+    mart:
+      +materialized: table

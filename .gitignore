@@ -1,0 +1,24 @@
+
+# dbt generated files
+target/
+dbt_packages/
+logs/
+*.log
+
+# Local dbt credentials
+profiles.yml
+dbt_projects_profiles.yml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system
+.DS_Store
+Thumbs.db

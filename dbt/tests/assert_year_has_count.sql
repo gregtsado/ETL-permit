@@ -1,0 +1,6 @@
+SELECT
+    YEAR
+FROM {{ ref('stg_permit_nationality') }}
+GROUP BY YEAR
+HAVING COALESCE(SUM(ACCEPT), 0) = 0
+   AND COALESCE(SUM(REFUSED), 0) = 0
